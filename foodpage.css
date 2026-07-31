@@ -1,0 +1,31 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.hero{
+    background:#ff914d;
+    color:white;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+    font-weight:bold;
+}
+
+.hero p{
+    font-size:20px;
+    margin:20px 0;
+}
+
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    margin-top:40px;
+}
